@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="Md. Emon Sarker, Computer Science student. AI, full stack, security.">
+<defs>
+<linearGradient id="em"><stop offset="0" stop-color="#ff3d00" stop-opacity="0"/><stop offset=".55" stop-color="#ff6a00"/><stop offset=".92" stop-color="#ffb347"/><stop offset="1" stop-color="#fff1d6"/></linearGradient>
+<linearGradient id="nm"><stop offset="0" stop-color="#fff4e2"/><stop offset=".55" stop-color="#ffc06a"/><stop offset="1" stop-color="#ff7a1a"/></linearGradient>
+<linearGradient id="sh"><stop offset="0" stop-color="#120b09"/><stop offset=".5" stop-color="#120b09" stop-opacity=".86"/><stop offset="1" stop-color="#120b09" stop-opacity="0"/></linearGradient>
+<radialGradient id="gl" cx=".86" cy=".5" r=".6"><stop offset="0" stop-color="#ff5a00" stop-opacity=".34"/><stop offset="1" stop-color="#ff5a00" stop-opacity="0"/></radialGradient>
+<pattern id="lo" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M12 0V48M36 0V48" stroke="#5a2f1c" opacity=".55"/><path d="M0 24H24M24 48H48M24 0H48" stroke="#6b3518" stroke-width="2" opacity=".4"/></pattern>
+<clipPath id="c"><rect width="1200" height="360" rx="18"/></clipPath>
+</defs>
+<style>
+.t{font-family:"Segoe UI",Inter,Helvetica,Arial,sans-serif}
+.m{font-family:Consolas,Menlo,"DejaVu Sans Mono",monospace}
+.w rect{height:3px;fill:url(#em);animation:w 8s linear infinite}
+.g{animation:g 5s ease-in-out infinite}
+@keyframes w{from{transform:translateX(-520px)}to{transform:translateX(1240px)}}
+@keyframes g{50%{opacity:.55}}
+@media (prefers-reduced-motion:reduce){.g{animation:none}.w rect{animation:none;transform:translateX(680px)}}
+</style>
+<g clip-path="url(#c)">
+<rect width="1200" height="360" fill="#120b09"/>
+<rect class="g" width="1200" height="360" fill="url(#gl)"/>
+<rect width="1200" height="360" fill="url(#lo)"/>
+<g class="w">
+<rect y="23" width="260" style="animation-duration:7.3s;animation-delay:-1.7s"/>
+<rect y="47" width="420" style="animation-duration:5.9s;animation-delay:-4.9s"/>
+<rect y="71" width="340" style="animation-duration:8.7s;animation-delay:-7s"/>
+<rect y="119" width="260" style="animation-duration:6.8s;animation-delay:-5.1s"/>
+<rect y="143" width="340" style="animation-duration:10s;animation-delay:-7.4s"/>
+<rect y="191" width="340" style="animation-duration:8.7s;animation-delay:-4.4s"/>
+<rect y="215" width="420" style="animation-duration:5.8s;animation-delay:-3.4s"/>
+<rect y="263" width="260" style="animation-duration:8.6s;animation-delay:-7.5s"/>
+<rect y="287" width="420" style="animation-duration:9.4s;animation-delay:-6s"/>
+<rect y="335" width="500" style="animation-duration:7s;animation-delay:-4.5s"/>
+</g>
+<rect width="936" height="360" fill="url(#sh)"/>
+<text class="m" x="64" y="112" font-size="19" fill="#ff9a4a">$ whoami</text>
+<text class="t" x="60" y="190" font-size="76" font-weight="800" letter-spacing="-1.5" fill="url(#nm)">Md. Emon Sarker</text>
+<text class="t" x="64" y="238" font-size="25" font-weight="600" fill="#f6dcc4">Computer Science student who learns by building</text>
+<text class="m" x="64" y="284" font-size="19" fill="#d79a72">AI / full stack / security</text>
+</g>
+</svg>
