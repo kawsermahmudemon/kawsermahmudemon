@@ -6,15 +6,67 @@
 <a href="mailto:emonsarker.personal@gmail.com"><img src="https://img.shields.io/badge/Email-2b1a14?style=for-the-badge&logo=gmail&logoColor=ff8a3d" alt="Email"/></a>
 </p>
 
-I'm a Computer Science student from Bangladesh. I learn by making things that run: small AI tools, web pages, and right now a desktop app in Java with my team.
+I'm a Computer Science student from Bangladesh. I learn by making things that run: AI tools, web apps for everyday problems in Bangladesh, and desktop programs in Java.
 
 ## Projects
 
-| Project | What it is | Built with |
-| :-- | :-- | :-- |
-| [**AI Projects**](https://github.com/kawsermahmudemon/ai-projects) | Seven self-contained projects: chatbot, computer vision, deep learning, text generation, LLMs, machine learning and NLP | Python, TensorFlow, scikit-learn, Hugging Face |
-| [**Portfolio**](https://github.com/kawsermahmudemon/portfolio) | My personal site, with scroll animation and a working terminal. [See it live](https://kawsermahmudemon.vercel.app) | HTML, CSS, JavaScript, GSAP |
-| [**Car Rental Management System**](https://github.com/bijoymitrastartup/Car-Rental-Management-System) | University team project, in progress: cars, customers, rentals and reports in one desktop app | Java, Swing |
+Five of these open in your browser with sample data. You don't need an account.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://emon-ai-projects.vercel.app"><img src="./assets/work/ai-projects.webp" width="100%" alt="AI Projects"/></a>
+<h3>AI Projects</h3>
+<p>Seven AI projects behind one web app. Draw a digit and a network reads it: 99.64% right on 10,000 test digits. It also sees through your camera and answers from your documents.</p>
+<p><sub>Python, PyTorch, ONNX, FastAPI</sub></p>
+<p><a href="https://emon-ai-projects.vercel.app"><b>Open the app</b></a> &nbsp; <a href="https://github.com/kawsermahmudemon/ai-projects">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://ekhari.vercel.app"><img src="./assets/work/ekhari.webp" width="100%" alt="Ek Hari (এক হাঁড়ি)"/></a>
+<h3>Ek Hari (এক হাঁড়ি)</h3>
+<p>Meals, bazar and month-end accounts for people who share a mess. Everyone has a plate. Tap it to eat or skip.</p>
+<p><sub>TypeScript, React, Hono, PostgreSQL</sub></p>
+<p><a href="https://ekhari.vercel.app"><b>Open the app</b></a> &nbsp; <a href="https://github.com/kawsermahmudemon/ekhari">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://shara-teal.vercel.app"><img src="./assets/work/shara.webp" width="100%" alt="Shara (সাড়া)"/></a>
+<h3>Shara (সাড়া)</h3>
+<p>Reads emergency messages in Bangla, Banglish and English, and tells a volunteer team who to reach first.</p>
+<p><sub>TypeScript, React, Hono, PostgreSQL</sub></p>
+<p><a href="https://shara-teal.vercel.app"><b>Open the app</b></a> &nbsp; <a href="https://github.com/kawsermahmudemon/shara">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://biyebari-sigma.vercel.app"><img src="./assets/work/biyebari.webp" width="100%" alt="Biyebari (বিয়েবাড়ি)"/></a>
+<h3>Biyebari (বিয়েবাড়ি)</h3>
+<p>Guests, WhatsApp invitations, meal batches and money for a wedding. Each family is a marigold that opens when they say yes.</p>
+<p><sub>TypeScript, React, Hono, PostgreSQL</sub></p>
+<p><a href="https://biyebari-sigma.vercel.app"><b>Open the app</b></a> &nbsp; <a href="https://github.com/kawsermahmudemon/biyebari">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://kham-five.vercel.app"><img src="./assets/work/kham.webp" width="100%" alt="Kham (খাম)"/></a>
+<h3>Kham (খাম)</h3>
+<p>Scholarship applications, packed in time. Each one is an envelope, and every finished paper is a stamp on it.</p>
+<p><sub>TypeScript, React, Hono, PostgreSQL</sub></p>
+<p><a href="https://kham-five.vercel.app"><b>Open the app</b></a> &nbsp; <a href="https://github.com/kawsermahmudemon/kham">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/kawsermahmudemon/garibhara"><img src="./assets/work/garibhara.webp" width="100%" alt="GariBhara (গাড়ি ভাড়া)"/></a>
+<h3>GariBhara (গাড়ি ভাড়া)</h3>
+<p>A desktop program for a small car rental shop, in plain Java with no library. The cars drive out of the yard when they are rented.</p>
+<p><sub>Java, Swing, Java2D</sub></p>
+<p><a href="https://github.com/kawsermahmudemon/garibhara"><b>See it in motion</b></a></p>
+</td>
+</tr>
+</table>
+
+Also:
+
+- [**Portfolio**](https://kawsermahmudemon.vercel.app): everything above with more detail, in English and Bangla. Every project has its own handloom cloth, drawn thread by thread. ([code](https://github.com/kawsermahmudemon/portfolio))
+- [**Car Rental Management System**](https://github.com/bijoymitrastartup/Car-Rental-Management-System): a university team project in Java, in progress.
 
 ## Tools I use and am learning
 
