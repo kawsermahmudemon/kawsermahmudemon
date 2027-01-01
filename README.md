@@ -49,7 +49,7 @@ Five of these open in your browser with sample data. You don't need an account.
 <td width="50%" valign="top">
 <a href="https://kham-five.vercel.app"><img src="./assets/work/kham.webp" width="100%" alt="Kham (খাম)"/></a>
 <h3>Kham (খাম)</h3>
-<p>Scholarship applications, packed in time. Each one is an envelope, and every finished paper is a stamp on it.</p>
+<p>Seventeen scholarships open to Bangladesh, and your applications packed in time. Each one is an envelope, and every finished paper is a stamp on it.</p>
 <p><sub>TypeScript, React, Hono, PostgreSQL</sub></p>
 <p><a href="https://kham-five.vercel.app"><b>Open the app</b></a> &nbsp; <a href="https://github.com/kawsermahmudemon/kham">Code</a></p>
 </td>
