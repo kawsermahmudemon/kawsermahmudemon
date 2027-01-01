@@ -10,9 +10,18 @@ I'm a Computer Science student from Bangladesh. I learn by making things that ru
 
 ## Projects
 
-Five of these open in your browser with sample data. You don't need an account.
+Six of these open in your browser. You don't need an account to look around.
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://teronodi.vercel.app"><img src="./assets/work/teronodi.webp" width="100%" alt="Teronodi (তেরোনদী)"/></a>
+<h3>Teronodi (তেরোনদী)</h3>
+<p>The website and office system of an agency for study, work, Hajj and travel abroad. It opens on a satellite map where a plane flies from Dhaka to the country you choose, and holds the rules, costs and papers for 47 countries. Clients follow their own file, and the office runs everything from its desk.</p>
+<p><sub>TypeScript, React, Hono, PostgreSQL</sub></p>
+<p><a href="https://teronodi.vercel.app"><b>Open the site</b></a></p>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://emon-ai-projects.vercel.app"><img src="./assets/work/ai-projects.webp" width="100%" alt="AI Projects"/></a>
