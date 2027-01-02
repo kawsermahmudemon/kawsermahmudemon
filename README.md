@@ -10,7 +10,7 @@ I'm a Computer Science student from Bangladesh. I learn by making things that ru
 
 ## Projects
 
-Six of these open in your browser. You don't need an account to look around.
+Nine of these open in your browser. You don't need an account to look around.
 
 <table>
 <tr>
@@ -31,14 +31,37 @@ Six of these open in your browser. You don't need an account to look around.
 <p><a href="https://emon-ai-projects.vercel.app"><b>Open the app</b></a> &nbsp; <a href="https://github.com/kawsermahmudemon/ai-projects">Code</a></p>
 </td>
 <td width="50%" valign="top">
+<a href="https://sinduk-dusky.vercel.app"><img src="./assets/work/sinduk.webp" width="100%" alt="Sinduk (সিন্দুক)"/></a>
+<h3>Sinduk (সিন্দুক)</h3>
+<p>A vault for the customers of a small online shop. Names, phones and addresses are encrypted, staff open only what the job needs, and every opening goes into a log that shows when somebody has touched it.</p>
+<p><sub>TypeScript, React, Hono, PostgreSQL</sub></p>
+<p><a href="https://sinduk-dusky.vercel.app"><b>Open the app</b></a> &nbsp; <a href="https://github.com/kawsermahmudemon/sinduk">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://kernel-khata.vercel.app"><img src="./assets/work/kernel-khata.webp" width="100%" alt="Kernel Khata (কার্নেল খাতা)"/></a>
+<h3>Kernel Khata (কার্নেল খাতা)</h3>
+<p>Operating system problems, solved step by step with the reason for each step: scheduling, deadlock, memory, paging and disk. Then solve one yourself and have it marked.</p>
+<p><sub>TypeScript, React, C</sub></p>
+<p><a href="https://kernel-khata.vercel.app"><b>Open the app</b></a> &nbsp; <a href="https://github.com/kawsermahmudemon/kernel-khata">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://porashona-one.vercel.app"><img src="./assets/work/porashona.webp" width="100%" alt="Porashona (পড়াশোনা)"/></a>
+<h3>Porashona (পড়াশোনা)</h3>
+<p>Paste your class routine and the semester is set up: what is next, how many classes you can still miss, and the CGPA you can reach. Works without internet.</p>
+<p><sub>TypeScript, React, offline web app</sub></p>
+<p><a href="https://porashona-one.vercel.app"><b>Open the app</b></a> &nbsp; <a href="https://github.com/kawsermahmudemon/porashona">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://ekhari.vercel.app"><img src="./assets/work/ekhari.webp" width="100%" alt="Ek Hari (এক হাঁড়ি)"/></a>
 <h3>Ek Hari (এক হাঁড়ি)</h3>
 <p>Meals, bazar and month-end accounts for people who share a mess. Everyone has a plate. Tap it to eat or skip.</p>
 <p><sub>TypeScript, React, Hono, PostgreSQL</sub></p>
 <p><a href="https://ekhari.vercel.app"><b>Open the app</b></a> &nbsp; <a href="https://github.com/kawsermahmudemon/ekhari">Code</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://shara-teal.vercel.app"><img src="./assets/work/shara.webp" width="100%" alt="Shara (সাড়া)"/></a>
 <h3>Shara (সাড়া)</h3>
@@ -46,6 +69,8 @@ Six of these open in your browser. You don't need an account to look around.
 <p><sub>TypeScript, React, Hono, PostgreSQL</sub></p>
 <p><a href="https://shara-teal.vercel.app"><b>Open the app</b></a> &nbsp; <a href="https://github.com/kawsermahmudemon/shara">Code</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://biyebari-sigma.vercel.app"><img src="./assets/work/biyebari.webp" width="100%" alt="Biyebari (বিয়েবাড়ি)"/></a>
 <h3>Biyebari (বিয়েবাড়ি)</h3>
@@ -53,8 +78,6 @@ Six of these open in your browser. You don't need an account to look around.
 <p><sub>TypeScript, React, Hono, PostgreSQL</sub></p>
 <p><a href="https://biyebari-sigma.vercel.app"><b>Open the app</b></a> &nbsp; <a href="https://github.com/kawsermahmudemon/biyebari">Code</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://kham-five.vercel.app"><img src="./assets/work/kham.webp" width="100%" alt="Kham (খাম)"/></a>
 <h3>Kham (খাম)</h3>
@@ -62,7 +85,9 @@ Six of these open in your browser. You don't need an account to look around.
 <p><sub>TypeScript, React, Hono, PostgreSQL</sub></p>
 <p><a href="https://kham-five.vercel.app"><b>Open the app</b></a> &nbsp; <a href="https://github.com/kawsermahmudemon/kham">Code</a></p>
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" valign="top">
 <a href="https://github.com/kawsermahmudemon/garibhara"><img src="./assets/work/garibhara.webp" width="100%" alt="GariBhara (গাড়ি ভাড়া)"/></a>
 <h3>GariBhara (গাড়ি ভাড়া)</h3>
 <p>A desktop program for a small car rental shop, in plain Java with no library. The cars drive out of the yard when they are rented.</p>
